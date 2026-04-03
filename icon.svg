@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#07080f"/>
+  <rect x="40" y="40" width="432" height="432" rx="60" fill="#0d1333"/>
+  <text x="256" y="210" font-family="Arial Black" font-size="130" font-weight="900" text-anchor="middle" fill="#e03050">BET</text>
+  <text x="256" y="340" font-family="Arial Black" font-size="95" font-weight="900" text-anchor="middle" fill="#4a8cff">TRACK</text>
+  <circle cx="430" cy="95" r="28" fill="#e03050"/>
+</svg>
